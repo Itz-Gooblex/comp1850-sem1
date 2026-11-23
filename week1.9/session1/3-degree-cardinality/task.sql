@@ -10,5 +10,8 @@
 -- To see the attributes belonging to each table
 .schema customers
 
+-- To see the degree of each database
+.schema customers as Degree;
+
 -- And to see a count of the total number of tuples
 SELECT COUNT(*) as Cardinality FROM customers; 

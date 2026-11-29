@@ -3,9 +3,9 @@ import httpx
 
 base_url = "https://dummyjson.com/"
 
-content = "product/"
+content = "posts/5"
 
-query = "search?q=Apple"
+query = ""
 
 url = base_url + content + query  # API request
 
@@ -15,4 +15,4 @@ print(response.status_code)   # HTTP response
 
 content = response.json()   # JSON data
 
-print(len(content))
+print(content)
